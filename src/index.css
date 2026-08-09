@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #fbfbfa;
+    --bg-surface: #ffffff;
+    --text-primary: #18181b;
+    --text-secondary: #71717a;
+    --border-line: #eaeaea;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Minimalist Card Styling */
+.minimal-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  border-radius: 12px;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.minimal-card:hover {
+  border-color: #d4d4d8;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Pastel Tag Accents */
+.tag-blue {
+  background-color: #e1f3fe;
+  color: #1f6c9f;
+}
+
+.tag-green {
+  background-color: #edf3ec;
+  color: #346538;
+}
+
+.tag-yellow {
+  background-color: #fbf3db;
+  color: #855400;
+}
+
+.tag-red {
+  background-color: #fdebec;
+  color: #9f2f2d;
+}
+
+.tag-purple {
+  background-color: #f3e8ff;
+  color: #6b21a8;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
+}
